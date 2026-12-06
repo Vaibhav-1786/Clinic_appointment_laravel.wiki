@@ -1,5 +1,3 @@
-# ClinicConnect — System Architecture
-
 > **Documentation Index:** [Product Requirements](PRD.md) · [Architecture](Architecture.md) · [Technical Requirements](TRD.md) · [Claude Instructions](Claude.md) · [Project Tasks](Tasks.md)
 
 | Field | Value |
