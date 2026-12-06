@@ -1,5 +1,3 @@
-# Project Overview
-
 ## What is ClinicConnect?
 
 ClinicConnect is a role-aware clinic management platform intended to support the outpatient journey—from clinic discovery and appointment booking to front-desk operations, clinical documentation, billing, notifications, and administration.
